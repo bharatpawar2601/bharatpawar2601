@@ -2,7 +2,7 @@
 
 ## 👨‍💻 About Me
 * 🎓 Computer Engineering Student
-* 🌐 Aspiring Full Stack Web Developer
+* 🌐 MERN Stack Web Developer
 * 🐍 Python Programmer
 * 💡 Passionate about building real-world projects
 * 📈 Open to Internship Opportunities
@@ -22,6 +22,7 @@
 * MySQL
 -----------------------------------------
 ## 🚀 Projects
+* Future Tech Academy
 * Calculator
 * Event Calender
 * Chatbot
