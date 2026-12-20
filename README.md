@@ -23,7 +23,7 @@
 -----------------------------------------
 ## 🚀 Projects
 * Future Tech Academy
-* Calculator
+* Calculator & Age Calculator
 * Event Calender
 * Chatbot
 * Number Guessing Game
@@ -36,5 +36,4 @@
 ## 📫 Connect With Me
 * LinkedIn: https://www.linkedin.com/in/bharat-pawar-bsp260105/
 * Email: bharatsp260105@gmail.com 
-
 ⭐ Thanks for visiting my profile!
