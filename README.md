@@ -9,19 +9,18 @@
 -----------------------------------------
 ## 🛠️ Skills
 ### Programming Languages
-* Python
-* JavaScript
-* C++
+* Python | JavaScript |  C++
+  
 ### Web Development
-* HTML
-* CSS
-* JavaScript
+* HTML  | CSS  | JavaScript
+  
 ### Tools & Technologies
 * GitHub
 * VS Code
 * MySQL
 -----------------------------------------
 ## 🚀 Projects
+* Movie Ticket Booking
 * Future Tech Academy
 * Calculator & Age Calculator
 * Event Calender
