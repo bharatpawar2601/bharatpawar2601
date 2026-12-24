@@ -21,19 +21,13 @@ Welcome to my GitHub profile! I'm a passionate Computer Engineering student inte
 ## 🛠️ Technical Skills
 
 **Programming Languages**
-- Python
-- JavaScript
-- C++
+- Python | JavaScript | C++
 
 **Web Development**
-- HTML5
-- CSS3
-- JavaScript
-- MERN Stack
+- HTML5 | CSS3 | JavaScript | MERN Stack
 
 **Database**
-- MySQL
-- SQL
+- MySQL | SQL
 
 **Tools & Technologies**
 - Git & GitHub
@@ -53,6 +47,8 @@ Welcome to my GitHub profile! I'm a passionate Computer Engineering student inte
 | 30 Hours PowerBI Training Program | Rubicon | Dec 2025 |
 | Internal Hackathon for SIH-2025 | SIH | 2025 |
 | AI MasterClass  |  Core2web  | Sep 2025 |
+| Certificate of Publication | IRE Journals | Dec 2026 |
+
 
 
 ---
