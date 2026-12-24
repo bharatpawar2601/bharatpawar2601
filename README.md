@@ -15,9 +15,7 @@
 * HTML  | CSS  | JavaScript
   
 ### Tools & Technologies
-* GitHub
-* VS Code
-* MySQL
+* GitHub | VS Code | MySQL
 -----------------------------------------
 ## 🚀 Projects
 * Movie Ticket Booking
