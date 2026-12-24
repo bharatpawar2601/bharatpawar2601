@@ -3,7 +3,7 @@
 ## 👨‍💻 About Me
 * 🎓 Computer Engineering Student
 * 🌐 MERN Stack Web Developer
-* 🐍 Python Programmer
+*    Python Programmer
 * 💡 Passionate about building real-world projects
 * 📈 Open to Internship Opportunities
 -----------------------------------------
