@@ -50,6 +50,10 @@ Welcome to my GitHub profile! I'm a passionate Computer Engineering student inte
 | Python with AI – Free Mini-Course | SkillEcted | Dec 2026 |
 | Crack Analyst Jobs in 2027 – Masterclass | WsCube Tech | Dec 2026 |
 | Internship Common Aptitude Test (ICAT) – Participation | ICAT | Oct 2026 |
+| 30 Hours PowerBI Training Program | Rubicon | Dec 2025 |
+| Internal Hackathon for SIH-2025 | SIH | 2025 |
+| AI MasterClass  |  Core2web  | Sep 2025 |
+
 
 ---
 
